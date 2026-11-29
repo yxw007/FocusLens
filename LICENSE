@@ -1,0 +1,26 @@
+Copyright (c) 2026 FocusLens. All rights reserved.
+
+FocusLens 是专有软件。本仓库仅用于分发官方构建产物与版本说明。
+
+未经版权所有者书面许可，不得复制、修改、分发、反向工程、反编译或
+以任何形式复用本软件的二进制文件、安装包及其中的任何部分。
+
+本软件按「现状」提供，不附带任何明示或暗示的担保，包括但不限于
+适销性、特定用途适用性和非侵权担保。在任何情况下，版权所有者
+均不对因使用本软件而产生的任何索赔、损害或其他责任负责。
+
+---
+
+This repository distributes official FocusLens builds only.
+
+FocusLens is proprietary software. No permission is granted to copy,
+modify, distribute, reverse engineer, decompile, or reuse the binaries
+and installers in this repository, in whole or in part, without prior
+written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE.
