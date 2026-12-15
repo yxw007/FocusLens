@@ -1,50 +1,52 @@
+[简体中文](README.zh-CN.md) | **English**
+
 # FocusLens
 
-自动跟随放大的 macOS 屏幕录制工具：录屏时自动放大鼠标操作区域，配合合成光标、裁剪、逐段变速，导出 MP4 / GIF。
+A macOS screen recorder that automatically zooms in on mouse activity: record your screen with automatic zoom on the cursor, combined with synthetic cursor effects, crop, per-segment speed control, and MP4 / GIF export.
 
-> 本仓库只发布**官方构建**与版本说明，不包含源码。
-> 源码维护在私有仓库，安装包由 CI 自动构建后发布到这里。
+> This repository only publishes **official builds** and release notes. It does not contain source code.
+> The source is maintained in a private repository; installers are built by CI and published here.
 
-## 下载
+## Download
 
-**[⬇️ 下载最新版](https://github.com/yxw007/FocusLens/releases/latest)**
+**[⬇️ Download latest](https://github.com/yxw007/FocusLens/releases/latest)**
 
-| 文件 | 用途 |
+| File | Purpose |
 | --- | --- |
-| `FocusLens-<version>-arm64.dmg` | 安装包（推荐） |
-| `FocusLens-<version>-arm64.zip` | 解压得到 App，供后续自动更新使用 |
-| `latest.json` | 版本清单（客户端升级用） |
+| `FocusLens-<version>-arm64.dmg` | Installer (recommended) |
+| `FocusLens-<version>-arm64.zip` | App archive, used for future auto-updates |
+| `latest.json` | Version manifest (used by in-app updates) |
 
-系统要求：**macOS 14+，Apple Silicon（arm64）**。暂不支持 Intel 机型与 Windows。
+Requirements: **macOS 14+, Apple Silicon (arm64)**. Intel Macs and Windows are not supported yet.
 
-## 安装
+## Installation
 
-1. 下载 `FocusLens-<version>-arm64.dmg`。
-2. 打开 dmg，把 **FocusLens** 拖进「应用程序」。
-3. 首次启动如果提示「无法验证开发者」：
-   - **macOS 15 及以上**：打开「系统设置 → 隐私与安全性」，在页面底部点「仍要打开」；
-   - **macOS 14**：按住 Control 点击 App 图标，选择「打开」。
-4. 首次录制前，在「系统设置 → 隐私与安全性 → **屏幕录制**」中勾选 FocusLens，然后重启应用。
+1. Download `FocusLens-<version>-arm64.dmg`.
+2. Open the dmg and drag **FocusLens** into Applications.
+3. If macOS says the developer cannot be verified on first launch:
+   - **macOS 15+**: open System Settings → Privacy & Security, then click **Open Anyway** at the bottom;
+   - **macOS 14**: Control-click the app icon and choose **Open**.
+4. Before your first recording, allow FocusLens in System Settings → Privacy & Security → **Screen Recording**, then restart the app.
 
-> 当前构建使用 ad-hoc 签名、未做 Apple 公证，所以首次启动需要上面这一步手动放行。
-> 每次升级后系统可能重新询问屏幕录制权限，属于同一原因。
+> Current builds are ad-hoc signed and not notarized by Apple, so the manual step above is required on first launch.
+> macOS may ask for Screen Recording permission again after each upgrade for the same reason.
 
-## 功能
+## Features
 
-- 全屏 / 自定义区域 / 窗口三种录制方式，桌面悬浮工具条与倒计时
-- 自动鼠标跟随放大，点击聚类生成可编辑缩放区间，也可手动取景
-- 编辑器支持 trim、split、ripple 删除、按片段 0.25–4× 变速、撤销 / 重做
-- 居中裁剪：Original / 16:9 / 9:16 / 1:1，实时预览
-- 导出 MP4 / GIF，可选 4K / 1440p / 1080p / 720p / 480p 与 10–60fps
-- 录制库：搜索、重命名、多选删除、定位文件
-- `.focuslens` 工程文件关联，双击即可回到编辑器
-- 简体中文 / English，跟随系统语言
+- Full screen / custom area / window recording modes, floating desktop toolbar and countdown
+- Automatic cursor-follow zoom; click clustering generates editable zoom ranges, manual framing supported
+- Editor with trim, split, ripple delete, per-segment 0.25–4× speed, undo / redo
+- Center crop presets: Original / 16:9 / 9:16 / 1:1, with live preview
+- MP4 / GIF export with 4K / 1440p / 1080p / 720p / 480p and 10–60fps
+- Recording library: search, rename, multi-select delete, reveal in Finder
+- `.focuslens` project file association, double-click to reopen in the editor
+- Simplified Chinese / English interface, follows system language
 
-## 版本说明
+## Release notes
 
-每个 Release 的正文包含该版本的变更与安装说明；
-机器可读的版本信息见 `latest.json`。
+Each Release body contains the changes for that version and installation instructions;
+machine-readable version info is available in `latest.json`.
 
-## 许可
+## License
 
-专有软件，版权归 FocusLens 所有。详见 [LICENSE](LICENSE)。
+Proprietary software, copyright FocusLens. See [LICENSE](LICENSE).
