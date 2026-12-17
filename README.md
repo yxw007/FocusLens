@@ -1,4 +1,4 @@
-[简体中文](README.zh-CN.md) | **English**
+**English** | [简体中文](README.zh-CN.md)
 
 # FocusLens
 
@@ -11,11 +11,11 @@ A macOS screen recorder that automatically zooms in on mouse activity: record yo
 
 **[⬇️ Download latest](https://github.com/yxw007/FocusLens/releases/latest)**
 
-| File | Purpose |
-| --- | --- |
-| `FocusLens-<version>-arm64.dmg` | Installer (recommended) |
+| File                            | Purpose                                   |
+| ------------------------------- | ----------------------------------------- |
+| `FocusLens-<version>-arm64.dmg` | Installer (recommended)                   |
 | `FocusLens-<version>-arm64.zip` | App archive, used for future auto-updates |
-| `latest.json` | Version manifest (used by in-app updates) |
+| `latest.json`                   | Version manifest (used by in-app updates) |
 
 Requirements: **macOS 14+, Apple Silicon (arm64)**. Intel Macs and Windows are not supported yet.
 
