@@ -7,6 +7,20 @@ A macOS screen recorder that automatically zooms in on mouse activity: record yo
 > This repository only publishes **official builds** and release notes. It does not contain source code.
 > The source is maintained in a private repository; installers are built by CI and published here.
 
+## Preview
+
+### Automatic zoom-on-cursor recording
+
+▶️ **[Watch the recording effect demo (MP4)](assets/recording-effect.mp4)**
+
+While recording, FocusLens tracks the cursor and automatically zooms into the area you are working on. Click activity is clustered into editable zoom ranges, so the finished video guides the viewer's attention without hand-placed keyframes.
+
+### Editor
+
+![FocusLens editor: background and framing controls on the left, live preview on the right, and a multi-segment speed timeline along the bottom](assets/editor.png)
+
+Everything happens in one window: adjust background, padding, corner radius and shadow on the left, preview in real time on the right, and split, delete or retime individual segments (2.2× shown) on the timeline. Save the project or export to MP4 / GIF from the top right.
+
 ## Download
 
 **[⬇️ Download latest](https://github.com/yxw007/FocusLens/releases/latest)**
